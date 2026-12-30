@@ -782,7 +782,7 @@ summary em{font:600 12px var(--sans);font-style:normal;color:var(--teal);margin-
     orcid: "https://orcid.org/0000-0002-1597-9077",
     youtube: "https://www.youtube.com/@robin280688/playlists",
     sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/6754387",
-    publons: "https://publons.com/researcher/4219441/pardomuan-robinson-sihombing/",
+    publons: "https://www.webofscience.com/wos/author/record/AEM-7354-2022",
     garuda: "https://garuda.kemdiktisaintek.go.id/author/view/5437779",
     academia: "https://independent.academia.edu/pardomuansihombing",
     rankless: "https://www.rankless.org/authors/pardomuan-robinson-sihombing",
@@ -1367,7 +1367,7 @@ window.DOI_RAW=[
 
   /* ---------- static fill ---------- */
   function badges() {
-    const items = [["Google Scholar", L.scholar, "#4285f4"], ["Scopus", L.scopus, "#e9711c"], ["ORCID", L.orcid, "#a6ce39"], ["ResearchGate", L.researchgate, "#00ccbb"], ["YouTube", L.youtube, "#ff3d3d"], ["SINTA", L.sinta, "#e5b567"], ["Publons", L.publons, "#8b7cf6"], ["Garuda", L.garuda, "#35c46a"], ["Academia", L.academia, "#6aa9ff"], ["Rankless", L.rankless, "#f472b6"], ["Top 1000 Scholar", L.scholarly, "#d4a017"]];
+    const items = [["Google Scholar", L.scholar, "#4285f4"], ["Scopus", L.scopus, "#e9711c"], ["ORCID", L.orcid, "#a6ce39"], ["ResearchGate", L.researchgate, "#00ccbb"], ["YouTube", L.youtube, "#ff3d3d"], ["SINTA", L.sinta, "#e5b567"], ["Web of Science", L.publons, "#8b7cf6"], ["Garuda", L.garuda, "#35c46a"], ["Academia", L.academia, "#6aa9ff"], ["Rankless", L.rankless, "#f472b6"], ["Top 1000 Scholar", L.scholarly, "#d4a017"]];
     $("#heroBadges").innerHTML = items.map(i => `<li><a href="${i[1]}" target="_blank" rel="noopener">${dot(i[2])}${i[0]}</a></li>`).join("");
   }
 
@@ -1428,7 +1428,7 @@ window.DOI_RAW=[
       ["Top 1000 Scholar 2026", "#d4a017", id ? `ScholarlyIndex · peringkat dunia #${m.scholarly.rank} dari ${f(m.scholarly.total)} (Top ${m.scholarly.pct}%) pada topik Data Mining and Machine Learning Applications, 2021–2025` : `ScholarlyIndex · world rank #${m.scholarly.rank} of ${f(m.scholarly.total)} (top 0.21%) in the Data Mining and Machine Learning Applications topic, 2021–2025`, [[id ? "Lihat peringkat" : "View ranking", L.scholarly]]],
       ["Rankless", "#f472b6", `${m.rankless.docs} ${id ? "karya" : "papers"} · h-index ${m.rankless.hindex} · ${f(m.rankless.citations)} ${id ? "sitasi (data OpenAlex)" : "citations (OpenAlex data)"}`, [[id ? "Buka profil" : "Open profile", L.rankless]]],
       ["Academia.edu", "#6aa9ff", id ? "Unggahan makalah & preprint" : "Papers & preprints", [[id ? "Buka profil" : "Open profile", L.academia]]],
-      ["Publons / Web of Science", "#8b7cf6", id ? "Rekam jejak peninjauan sejawat" : "Peer-review record", [[id ? "Buka profil" : "Open profile", L.publons]]]
+      ["Web of Science (Publons)", "#8b7cf6", id ? "Rekam jejak peninjauan sejawat" : "Peer-review record", [[id ? "Buka profil" : "Open profile", L.publons]]]
     ];
     const nDoi = CV.pubs.filter(p => p[7]).length;
     $("#accGrid").innerHTML = A.map(c => `<div class="acard" style="--c:${c[1]}"><h3>${c[0]}</h3><p>${c[2]}</p><div class="alinks">${c[3].map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join("")}</div></div>`).join("") +
